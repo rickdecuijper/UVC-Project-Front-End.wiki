@@ -18,6 +18,8 @@ Dit zijn al onze afgesloten pull requests van de Backend
 
 <img width="720" height="400" alt="image" src="https://github.com/user-attachments/assets/6194f658-d082-4b44-9912-e4436a9f236e" />
 
+Dit is onze branching model
+
 <img width="1027" height="129" alt="network graph frontend goed" src="https://github.com/user-attachments/assets/51bc7eac-1720-40d8-b7da-fb25d35777b9" />
 
 Dit is onze branching model van de Frontend
@@ -38,13 +40,21 @@ Op de grafieken hierboven zie je de Network Graphs van onze Frontend en Backend.
 
 ### 2.3 The branching model support multiple releases
 
+<img width="817" height="1149" alt="image" src="https://github.com/user-attachments/assets/4b53afc4-027e-458d-949c-6772648d400b" />
+
 In de grafieken en de lijst met Pull Requests zien we dat alle losse takken uiteindelijk weer samenkomen in de dev branch en daarna samenkomen in de witte main lijn. Elke keer als we een hoop features af hadden of we met de sprint een release moesten doen en deze naar de main hebben gezet, hebben we een nieuwe release van de software gedaan. Zo bleef de website vanaf de main altijd werken terwijl wij in de achtergrond alweer aan de volgende versie werkten op de dev branch.
 
 ### 2.4 The branching model support a hotfix scenario (on released software)
 
+<img width="815" height="598" alt="image" src="https://github.com/user-attachments/assets/b628096f-b380-4e8a-8940-de27dd8fc5f9" />
+
 We hebben ook laten zien dat we snel fouten kunnen fixen als de software al live staat maar er nog een foutje is. In de Backend grafiek zie je aan het einde de branch hotfix_avatar_seed. Er zat een foutje in de database-data van de avatars, dus hebben we snel een aparte branch gemaakt om dit te repareren en direct weer in de main te zetten. Ook zie je in de Pull Request-lijst een Hotfix pipeline 2.4 staan, wat aangeeft dat we dit model echt gebruiken voor noodreparaties.
 
 ### 3.1 Other branching models / workflows are useful as well but did not fit the teams way of working
+
+<img width="1027" height="129" alt="network graph frontend goed" src="https://github.com/user-attachments/assets/51bc7eac-1720-40d8-b7da-fb25d35777b9" />
+
+<img width="914" height="362" alt="image" src="https://github.com/user-attachments/assets/02e6309f-ec54-434a-8654-97ed8d25b5b9" />
 
 We hebben gekeken naar andere branching models, zoals Trunk-based development (waarbij iedereen direct in de main werkt). Dat is misschien sneller, maar voor ons project vonden we dat te riskant en niet handig. Omdat we met meerdere mensen aan verschillende onderdelen werkten, gaven de aparte branches en de Pull Requests ons een extra check om zeker te weten dat goede code op github kwam. Dit zorgde ervoor dat de main branch altijd stabiel bleef en de dev branch voor ontwikkelen was en we elkaars fouten konden zien en opmerken voordat ze live gingen. Daarom paste dit model het beste bij hoe wij als team wilden samenwerken.
 
