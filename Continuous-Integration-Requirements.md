@@ -106,20 +106,29 @@ We hebben gekeken naar andere branching models, zoals Trunk-based development (w
 
 ### 1.1 Unit tests are executed locally inside the IDE
 
+<img width="1415" height="617" alt="image" src="https://github.com/user-attachments/assets/968fcdf0-23d3-462b-8416-2020cf048bde" />
+
 ### 2.1 Unit tests are automatically executed inside the development pipeline
 
 <img width="1259" height="546" alt="image" src="https://github.com/user-attachments/assets/5b90c012-e859-496a-bb76-5d698c534abd" />
 
 ### 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standard
 
+<img width="569" height="758" alt="image" src="https://github.com/user-attachments/assets/b80db9be-e4e0-4429-9ce5-03b3631ea795" />
+
+<img width="890" height="704" alt="image" src="https://github.com/user-attachments/assets/afbd1558-831d-4f72-a1a1-2899649e63b0" />
+
+<img width="1250" height="760" alt="image" src="https://github.com/user-attachments/assets/7ae239ad-62ca-4525-943d-ff4692a501ce" />
+
 ### 2.3 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells and cyclomatic complexity, code coverage
 
 <img width="1340" height="567" alt="image" src="https://github.com/user-attachments/assets/60ec54ff-e650-4e18-b04b-14f960a57378" />
+
 <img width="1182" height="206" alt="image" src="https://github.com/user-attachments/assets/b471ccee-7aee-40d8-9083-d630d847e7c8" />
 
 <img width="1320" height="670" alt="image" src="https://github.com/user-attachments/assets/f6ffbd3d-b86b-4aa9-8866-9f22f5fc79f5" />
-<img width="1290" height="780" alt="image" src="https://github.com/user-attachments/assets/7bee888b-3ab6-4582-86a0-1e6043732980" />
 
+<img width="1290" height="780" alt="image" src="https://github.com/user-attachments/assets/7bee888b-3ab6-4582-86a0-1e6043732980" />
 
 ### 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
 
