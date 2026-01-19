@@ -98,7 +98,7 @@ TODO
 
 ### 1.1 The software is released to the end user
 
-VOEG HIER EEN SCREENSHOT IN VAN DE LIVE WEBSITE
+<img width="1864" height="996" alt="image" src="https://github.com/user-attachments/assets/589990fc-807b-472a-b826-7a48df31b3ee" />
 
 De applicatie is succesvol uitgebracht. De applicatie is niet alleen lokale code op GitHub, maar is live gehost. Hierdoor is de app voor de klant en de gebruikers toegankelijk via een publieke URL.
 
