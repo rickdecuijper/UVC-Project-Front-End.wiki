@@ -6,6 +6,8 @@ This set of pages will feature all proof for these assignments.
 
 ### 1.1 Pull-requests are used to add new software to the main repository
 
+<img width="1519" height="550" alt="image" src="https://github.com/user-attachments/assets/c72c3635-bf72-443e-9587-34c54207b8b9" />
+
 ### 2.1 A branching model exists that supports collaboration between team members
 
 ### 2.2 The branching model supports multiple feature development
