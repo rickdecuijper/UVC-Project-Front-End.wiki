@@ -256,7 +256,7 @@ Onze backlog is gevuld op basis van de beschikbare capaciteit. We hebben bereken
 
 ### 2.4 The new software is tested locally (system test)
 
-VOEG HIER EEN FOTO VAN DE TESTS
+<img width="1248" height="819" alt="image" src="https://github.com/user-attachments/assets/4a365fcc-48cc-4199-82b9-ee16ae724295" />
 
 ### 2.5 A release has been rolled-back to an earlier stable version
 
