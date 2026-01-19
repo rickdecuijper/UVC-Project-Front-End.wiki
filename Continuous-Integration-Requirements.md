@@ -82,7 +82,7 @@ We used Github Actions for our CI pipelene
 
 ### 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
 
-TODO
+![uml sequence diagram](https://github.com/user-attachments/assets/da714baa-8888-4462-9dfa-c9417ff38db0)
 
 ### 2.4 The software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker (containerization is applied)
 
