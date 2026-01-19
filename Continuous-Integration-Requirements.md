@@ -6,17 +6,45 @@ This set of pages will feature all proof for these assignments.
 
 ### 1.1 Pull-requests are used to add new software to the main repository
 
-<img width="1519" height="550" alt="image" src="https://github.com/user-attachments/assets/c72c3635-bf72-443e-9587-34c54207b8b9" />
+<img width="741" height="978" alt="image" src="https://github.com/user-attachments/assets/387ec77b-0fb0-4883-9bab-9afa6dcb6df9" />
+
+Dit zijn al onze afgesloten pull requests van de Frontend
+
+<img width="1477" height="693" alt="image" src="https://github.com/user-attachments/assets/ee1b538c-dbd1-4f73-aa65-bf5da60e306f" />
+
+Dit zijn al onze afgesloten pull requests van de Backend
 
 ### 2.1 A branching model exists that supports collaboration between team members
 
+<img width="1027" height="129" alt="network graph frontend goed" src="https://github.com/user-attachments/assets/51bc7eac-1720-40d8-b7da-fb25d35777b9" />
+
+Dit is onze branching model van de Frontend
+
+[Network Graph Frontend](https://github.com/rickdecuijper/UVC-Project-Front-End/network)
+
+<img width="914" height="362" alt="image" src="https://github.com/user-attachments/assets/02e6309f-ec54-434a-8654-97ed8d25b5b9" />
+
+Dit is onze branching model van de Backend
+
+[Network Graph Backend](https://github.com/rickdecuijper/UVC-project-Back-End/network)
+
+Deze grafieken laten zien dat we niet allemaal in 1 lijn werkten, maar dat er verschillende takken naast elkaar liepen. Dit laat zien dat we een systeem hadden waardoor we als teamleden tegelijkertijd aan de code konden werken zonder elkaar in de weg te zitten.
+
 ### 2.2 The branching model supports multiple feature development
+
+Op de grafieken hierboven zie je de Network Graphs van onze Frontend en Backend. Hier is goed te zien dat we een branching model hebben gebruikt waardoor we makkelijk het hele team tegelijk konden werken. De verschillende lijnen met namen zoals login, database en avatar-service-setup laten zien dat iedereen zijn eigen branch had en aan deze branches tegelijkertijd is gewerkt. Hierdoor konden we aan verschillende dingen bouwen zonder dat we elkaars code kapot maakten of per ongeluk overschreven
 
 ### 2.3 The branching model support multiple releases
 
+In de grafieken en de lijst met Pull Requests zien we dat alle losse takken uiteindelijk weer samenkomen in de dev branch en daarna samenkomen in de witte main lijn. Elke keer als we een hoop features af hadden of we met de sprint een release moesten doen en deze naar de main hebben gezet, hebben we een nieuwe release van de software gedaan. Zo bleef de website vanaf de main altijd werken terwijl wij in de achtergrond alweer aan de volgende versie werkten op de dev branch.
+
 ### 2.4 The branching model support a hotfix scenario (on released software)
 
+We hebben ook laten zien dat we snel fouten kunnen fixen als de software al live staat maar er nog een foutje is. In de Backend grafiek zie je aan het einde de branch hotfix_avatar_seed. Er zat een foutje in de database-data van de avatars, dus hebben we snel een aparte branch gemaakt om dit te repareren en direct weer in de main te zetten. Ook zie je in de Pull Request-lijst een Hotfix pipeline 2.4 staan, wat aangeeft dat we dit model echt gebruiken voor noodreparaties.
+
 ### 3.1 Other branching models / workflows are useful as well but did not fit the teams way of working
+
+We hebben gekeken naar andere branching models, zoals Trunk-based development (waarbij iedereen direct in de main werkt). Dat is misschien sneller, maar voor ons project vonden we dat te riskant en niet handig. Omdat we met meerdere mensen aan verschillende onderdelen werkten, gaven de aparte branches en de Pull Requests ons een extra check om zeker te weten dat goede code op github kwam. Dit zorgde ervoor dat de main branch altijd stabiel bleef en de dev branch voor ontwikkelen was en we elkaars fouten konden zien en opmerken voordat ze live gingen. Daarom paste dit model het beste bij hoe wij als team wilden samenwerken.
 
 ## Learning outcome 3
 
@@ -25,8 +53,6 @@ This set of pages will feature all proof for these assignments.
 ### 1.2 The build process is automatically triggered on push
 
 ### 2.1 Developers are informed when a build fails
-
-<img width="748" height="352" alt="image" src="https://github.com/user-attachments/assets/eda8cd21-8100-4eed-9c47-78adbe9bcdc7" />
 
 ### 2.2 The development pipeline produces working software
 
@@ -67,8 +93,6 @@ This set of pages will feature all proof for these assignments.
 ## Learning outcome 5
 
 ### 1.1 Unit tests are executed locally inside the IDE
-Unit tests in Local IDE
-<img width="1006" height="634" alt="image" src="https://github.com/user-attachments/assets/2de6cdc7-ab0e-4eab-8193-2be794777577" />
 
 ### 2.1 Unit tests are automatically executed inside the development pipeline
 
