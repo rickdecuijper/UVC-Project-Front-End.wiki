@@ -247,6 +247,8 @@ Images showing a sprint planning we made for Sprint 1 starting the 17 of Novembe
 
 ### 1.4 The new software is smoke tested
 
+<img width="985" height="709" alt="image" src="https://github.com/user-attachments/assets/04a6d00a-39c1-4909-b540-3cecd0ebcbb4" />
+
 <img width="426" height="1093" alt="image" src="https://github.com/user-attachments/assets/11201c62-44e4-4a30-b34a-702951702753" />
 
 Na elke release hebben we een smoke test gedaan. Dit is een korte check van de belangrijkste functies om te kijken of de app niet meteen ermee stopt na een update
