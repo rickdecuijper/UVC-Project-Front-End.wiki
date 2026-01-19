@@ -31,3 +31,43 @@ This set of pages will feature all proof for these assignments.
 ### 2.4 The software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker (containerization is applied)
 
 ### 3.1 Environmental parameters are managed separately
+
+## Learning outcome 4
+
+### 1.1 The software is released to the end user
+
+### 1.2 Every release is based on well formatted user stories
+
+### 1.3 A sprint planning is being held, and a sprint planning is made
+
+### 1.4 The new software is smoke tested
+
+### 2.1 A feature release has been realized
+
+### 2.2 An overview exists of all released user stories (and in which release)
+
+### 2.3 The backlog contains all the items for _a_ available development days per sprint * _n_ sprints * _m_ developers
+
+### 2.4 The new software is tested locally (system test)
+
+### 2.5 A release has been rolled-back to an earlier stable version
+
+### 2.6 A hotfix release has been realized
+
+### 2.7 Project documentation has been updated for every release (to support onboarding a new developer / tester)
+
+### 2.8 The new software is tested with the end user (acceptance test)
+
+### 3.1 A (release schedule) planning is made for the long run, coördinated with the end user and developers
+
+## Learning outcome 5
+
+### 1.1 Unit tests are executed locally inside the IDE
+
+### 2.1 Unit tests are automatically executed inside the development pipeline
+
+### 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standard
+
+### 2.3 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells and cyclomatic complexity, code coverage
+
+### 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
