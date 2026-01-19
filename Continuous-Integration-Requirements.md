@@ -24,6 +24,8 @@ This set of pages will feature all proof for these assignments.
 
 ### 2.1 Developers are informed when a build fails
 
+<img width="748" height="352" alt="image" src="https://github.com/user-attachments/assets/eda8cd21-8100-4eed-9c47-78adbe9bcdc7" />
+
 ### 2.2 The development pipeline produces working software
 
 ### 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
