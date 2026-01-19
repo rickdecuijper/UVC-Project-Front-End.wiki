@@ -86,6 +86,11 @@ We used Github Actions for our CI pipelene
 
 ### 1.3 A sprint planning is being held, and a sprint planning is made
 
+Images showing a sprint planning we made for Sprint 1 starting the 17 of November. It shows the tasks assigned to each team member and at which date they are expected to work at their tasks.
+
+<img width="924" height="967" alt="LO4 1 3 Proof1" src="https://github.com/user-attachments/assets/8946a1b6-351e-4494-bc7f-2840ea95fbe8" />
+<img width="922" height="726" alt="LO4 1 3 Proof2" src="https://github.com/user-attachments/assets/f1797ea7-3ad3-45c0-8a9f-e5464b4f7b3d" />
+
 ### 1.4 The new software is smoke tested
 
 ### 2.1 A feature release has been realized
