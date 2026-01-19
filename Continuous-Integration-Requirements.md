@@ -301,9 +301,9 @@ Toen de pipeline kapot ging, hebben we een hotfix uitgevoerd die nodig was buite
 
 ### 2.7 Project documentation has been updated for every release (to support onboarding a new developer / tester)
 
-FOTO VAN DE README.md WAAR STAAT HOE WE DE BACKEND EN FRONTEND MOETEN OPSTARTEN
+<img width="676" height="1147" alt="LO4 2 7 Proof1" src="https://github.com/user-attachments/assets/e29e864b-26b3-4c41-97c0-9d10963ecabd" />
 
-Bij elke release houden we documentatie bij. Hierdoor kan een nieuwe developer direct zien hoe de nieuwste versie van de software lokaal gedraaid moet worden
+Bij elke release houden we documentatie bij. Hierdoor kan een nieuwe developer direct zien hoe de nieuwste versie van de software lokaal gedraaid moet worden. De bijgesloten foto van de readme geeft instructies hoe een gebruiker de repositories moet clonen, opzetten, en laten draaien.
 
 ### 2.8 The new software is tested with the end user (acceptance test)
 
