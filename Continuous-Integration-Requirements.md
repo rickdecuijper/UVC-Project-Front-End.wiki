@@ -114,4 +114,13 @@ We hebben gekeken naar andere branching models, zoals Trunk-based development (w
 
 ### 2.3 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells and cyclomatic complexity, code coverage
 
+<img width="1340" height="567" alt="image" src="https://github.com/user-attachments/assets/60ec54ff-e650-4e18-b04b-14f960a57378" />
+<img width="1182" height="206" alt="image" src="https://github.com/user-attachments/assets/b471ccee-7aee-40d8-9083-d630d847e7c8" />
+
+<img width="1320" height="670" alt="image" src="https://github.com/user-attachments/assets/f6ffbd3d-b86b-4aa9-8866-9f22f5fc79f5" />
+<img width="1290" height="780" alt="image" src="https://github.com/user-attachments/assets/7bee888b-3ab6-4582-86a0-1e6043732980" />
+
+
 ### 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
+
+N/A
