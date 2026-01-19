@@ -82,7 +82,9 @@ We used Github Actions for our CI pipelene
 
 ### 1.1 The software is released to the end user
 
-//
+VOEG HIER EEN SCREENSHOT IN VAN DE LIVE WEBSITE
+
+De applicatie is succesvol uitgebracht. De applicatie is niet alleen lokale code op GitHub, maar is live gehost. Hierdoor is de app voor de klant en de gebruikers toegankelijk via een publieke URL.
 
 ### 1.2 Every release is based on well formatted user stories
 
@@ -241,7 +243,7 @@ We hebben een volledige nieuwe functies (bijvoorbeeld het Frontend deel van de A
 
 ### 2.2 An overview exists of all released user stories (and in which release)
 
-
+FOTO VAN EEN OVERVIEW VAN DE USER STORYS EN WANNEER ZE ZIJN GERELEASED
 
 ### 2.3 The backlog contains all the items for _a_ available development days per sprint * _n_ sprints * _m_ developers
 
@@ -254,7 +256,7 @@ Onze backlog is gevuld op basis van de beschikbare capaciteit. We hebben bereken
 
 ### 2.4 The new software is tested locally (system test)
 
-//
+VOEG HIER EEN FOTO VAN DE TESTS
 
 ### 2.5 A release has been rolled-back to an earlier stable version
 
@@ -278,7 +280,17 @@ Bij elke release houden we documentatie bij. Hierdoor kan een nieuwe developer d
 
 ### 2.8 The new software is tested with the end user (acceptance test)
 
-//
+<img width="658" height="1087" alt="image" src="https://github.com/user-attachments/assets/7865430d-e0db-46c6-8307-c62745dc78ed" />
+<img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/886e6f01-47ef-4551-9b70-8bd80ee6bf66" />
+<img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/1eb2e382-b5d4-451c-863c-acc7b1b1e7f5" />
+<img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/d6e3e6a9-e4c9-4c4c-8a49-aa982aeef7bb" />
+<img width="1027" height="1240" alt="image" src="https://github.com/user-attachments/assets/98dd8d60-b861-4018-946f-4ace67871cf9" />
+<img width="1027" height="937" alt="image" src="https://github.com/user-attachments/assets/09cdef91-5cb3-4316-82e6-818732057c41" />
+
+
+Om te controleren of de applicatie wel goed aansluit bij wat de doelgroep wilt, hebben we een acceptatietest uitgevoerd bij basisschool Het Kompas en bij familie die ook binnen de doelgroep valt. Hierbij hebben we een onderwijsassistent, 2 leraren en meerdere leerlingen de applicatie en het prototype laten testen en hier nuttige feedback uit verzameld.
+
+
 
 ### 3.1 A (release schedule) planning is made for the long run, coördinated with the end user and developers
 
