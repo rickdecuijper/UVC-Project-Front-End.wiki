@@ -68,15 +68,31 @@ We used Github Actions for our CI pipelene
 
 ### 1.2 The build process is automatically triggered on push
 
+<img width="1385" height="454" alt="image" src="https://github.com/user-attachments/assets/3b3b6263-16cd-4926-9723-e09449de6111" />
+
 ### 2.1 Developers are informed when a build fails
+
+<img width="1092" height="637" alt="image" src="https://github.com/user-attachments/assets/e23b894e-298e-4842-9f59-6b69ab7f2361" />
+
+<img width="1240" height="246" alt="image" src="https://github.com/user-attachments/assets/b67dafce-a75c-4521-98ba-f23861225bf4" />
 
 ### 2.2 The development pipeline produces working software
 
+<img width="1816" height="746" alt="image" src="https://github.com/user-attachments/assets/b589f866-9d0f-45c5-b268-fb35d55b6fb8" />
+
 ### 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
+
+TODO
 
 ### 2.4 The software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker (containerization is applied)
 
+TODO
+
 ### 3.1 Environmental parameters are managed separately
+
+<img width="1190" height="219" alt="image" src="https://github.com/user-attachments/assets/f6633021-6c9b-485f-8d50-d36924f64fe1" />
+
+<img width="1068" height="321" alt="image" src="https://github.com/user-attachments/assets/e6e0bb65-087d-43d6-b371-693495a7536c" />
 
 ## Learning outcome 4
 
