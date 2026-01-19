@@ -16,6 +16,8 @@ Dit zijn al onze afgesloten pull requests van de Backend
 
 ### 2.1 A branching model exists that supports collaboration between team members
 
+<img width="720" height="400" alt="image" src="https://github.com/user-attachments/assets/6194f658-d082-4b44-9912-e4436a9f236e" />
+
 <img width="1027" height="129" alt="network graph frontend goed" src="https://github.com/user-attachments/assets/51bc7eac-1720-40d8-b7da-fb25d35777b9" />
 
 Dit is onze branching model van de Frontend
