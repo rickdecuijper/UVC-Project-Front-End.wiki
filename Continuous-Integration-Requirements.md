@@ -73,7 +73,6 @@ We used Github Actions for our CI pipelene
 ### 2.2 The development pipeline produces working software
 
 ### 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
-![uml sequence diagram](https://github.com/user-attachments/assets/23fcbce7-689d-4f9e-a006-358ec3f585e8)
 
 ### 2.4 The software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker (containerization is applied)
 
@@ -83,7 +82,13 @@ We used Github Actions for our CI pipelene
 
 ### 1.1 The software is released to the end user
 
+//
+
 ### 1.2 Every release is based on well formatted user stories
+
+<FOTO VAN DE USER STORIES OF GITHUB ISSUES>
+
+We bouwen onze applicatie aan de hand van onze opgestelde User Story. Elke toevoeging aan de app begint met een User Story die is opgezet. Dit zorgt ervoor dat we altijd bouwen wat de gebruiker nodig heeft of wilt.
 
 ### 1.3 A sprint planning is being held, and a sprint planning is made
 
@@ -94,23 +99,60 @@ Images showing a sprint planning we made for Sprint 1 starting the 17 of Novembe
 
 ### 1.4 The new software is smoke tested
 
+<img width="426" height="1093" alt="image" src="https://github.com/user-attachments/assets/11201c62-44e4-4a30-b34a-702951702753" />
+
+Na elke release hebben we een smoke test gedaan. Dit is een korte check van de belangrijkste functies om te kijken of de app niet meteen ermee stopt na een update
+
 ### 2.1 A feature release has been realized
+
+<img width="1238" height="962" alt="image" src="https://github.com/user-attachments/assets/42b04404-58ac-4359-b0c5-57629a238c5b" />
+
+We hebben een volledige nieuwe functies (bijvoorbeeld het Frontend deel van de Avatar-module) afgerond en toegevoegd aan de hoofdversie van de software
 
 ### 2.2 An overview exists of all released user stories (and in which release)
 
+
+
 ### 2.3 The backlog contains all the items for _a_ available development days per sprint * _n_ sprints * _m_ developers
+
+<img width="713" height="1010" alt="image" src="https://github.com/user-attachments/assets/356c613c-1f75-4721-b452-25b214417dc2" />
+<img width="709" height="1002" alt="image" src="https://github.com/user-attachments/assets/1aa3c389-6551-47c2-b196-29eb5660a731" />
+<img width="707" height="1005" alt="image" src="https://github.com/user-attachments/assets/609d37ea-9cce-4256-a339-a465edbfff2e" />
+<img width="705" height="224" alt="image" src="https://github.com/user-attachments/assets/05dbbdda-9035-4c31-94a3-a4995a15934b" />
+
+Onze backlog is gevuld op basis van de beschikbare capaciteit. We hebben berekend hoeveel ontwikkelingsdagen we hebben per sprint, vermenigvuldigd met het aantal ontwikkelaars. Dit zorgde voor een realistische planning waarbij de backlog groot genoeg is voor de gehele tijd dat we aan het project werkten.
 
 ### 2.4 The new software is tested locally (system test)
 
+//
+
 ### 2.5 A release has been rolled-back to an earlier stable version
+
+<img width="1244" height="911" alt="image" src="https://github.com/user-attachments/assets/a255c90f-9242-42d4-8643-03af6bb1fd33" />
+
+Toen een update (Pull request #23) voor problemen zorgde, hebben we direct een Roll-back uitgevoerd (Pull request #24) om terug te keren naar de laatste stabiele versie. Dit bewijst dat we snel fouten ongedaan kunnen maken als dit nodig is.
 
 ### 2.6 A hotfix release has been realized
 
+<img width="1234" height="1250" alt="image" src="https://github.com/user-attachments/assets/c9269c46-4875-419f-bd25-3c35d7ee889e" />
+<img width="985" height="1214" alt="image" src="https://github.com/user-attachments/assets/52b1afa9-e00a-4bf0-829a-51ba90d48da0" />
+<img width="917" height="816" alt="image" src="https://github.com/user-attachments/assets/c25d935d-719f-4f4f-9776-d9c3f2948d60" />
+
+Toen de pipeline kapot ging, hebben we een hotfix uitgevoerd die nodig was buiten de normale planning, zodat het ontwikkelingsproces niet stil kwam liggen en iedereen nog door kon.
+
 ### 2.7 Project documentation has been updated for every release (to support onboarding a new developer / tester)
+
+<FOTO VAN DE README.md WAAR STAAT HOE WE DE BACKEND EN FRONTEND MOETEN OPSTARTEN>
+
+Bij elke release houden we documentatie bij. Hierdoor kan een nieuwe developer direct zien hoe de nieuwste versie van de software lokaal gedraaid moet worden
 
 ### 2.8 The new software is tested with the end user (acceptance test)
 
+//
+
 ### 3.1 A (release schedule) planning is made for the long run, coördinated with the end user and developers
+
+//
 
 ## Learning outcome 5
 
