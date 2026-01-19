@@ -261,7 +261,23 @@ We hebben een volledige nieuwe functies (bijvoorbeeld het Frontend deel van de A
 
 ### 2.2 An overview exists of all released user stories (and in which release)
 
-FOTO VAN EEN OVERVIEW VAN DE USER STORYS EN WANNEER ZE ZIJN GERELEASED
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+User Story | Sprint / Release
+-- | --
+As a user, I want to create a new task with a title, description, date and timeframe so that I can plan my activities. | Sprint 1 – Release 1.0
+As a user, I want to view an overview of all my tasks so that I can easily see what I need to do. | Sprint 1 – Release 1.0
+As a user, I want my tasks to be stored in a database so that my data is saved and persists between sessions. | Sprint 2 – Release 1.1
+As a user, I want to edit an existing task so that I can update task information when needed. | Sprint 2 – Release 1.1
+As a user, I want to delete a task so that I can remove tasks that are no longer relevant. | Sprint 2 – Release 1.1
+As a user, I want to register an account so that I can create a personal profile. | Sprint 3 – Release 1.2
+As a user, I want to remain logged in using cookies so that I do not have to log in every time. | Sprint 3 – Release 1.2
+As a user, I want to choose an avatar so that I can personalize my account. | Sprint 3 – Release 1.2
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ### 2.3 The backlog contains all the items for _a_ available development days per sprint * _n_ sprints * _m_ developers
 
