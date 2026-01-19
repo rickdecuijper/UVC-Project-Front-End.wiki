@@ -63,6 +63,8 @@ This set of pages will feature all proof for these assignments.
 ## Learning outcome 5
 
 ### 1.1 Unit tests are executed locally inside the IDE
+Unit tests in Local IDE
+<img width="1006" height="634" alt="image" src="https://github.com/user-attachments/assets/2de6cdc7-ab0e-4eab-8193-2be794777577" />
 
 ### 2.1 Unit tests are automatically executed inside the development pipeline
 
