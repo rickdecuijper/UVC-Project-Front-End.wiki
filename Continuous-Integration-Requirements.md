@@ -1,4 +1,4 @@
-The Developers of this application have been given the assignment to document proof of various aspects of Continuous Integration.
+````The Developers of this application have been given the assignment to document proof of various aspects of Continuous Integration.
 
 This set of pages will feature all proof for these assignments.
 
@@ -260,7 +260,7 @@ Na elke release hebben we een smoke test gedaan. Dit is een korte check van de b
 We hebben een volledige nieuwe functies (bijvoorbeeld het Frontend deel van de Avatar-module) afgerond en toegevoegd aan de hoofdversie van de software
 
 ### 2.2 An overview exists of all released user stories (and in which release)
-
+`
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
@@ -278,6 +278,7 @@ As a user, I want to choose an avatar so that I can personalize my account. | Sp
 </body></html><!--EndFragment-->
 </body>
 </html>
+`
 
 ### 2.3 The backlog contains all the items for _a_ available development days per sprint * _n_ sprints * _m_ developers
 
