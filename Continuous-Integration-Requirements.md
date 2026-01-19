@@ -98,6 +98,8 @@ We hebben gekeken naar andere branching models, zoals Trunk-based development (w
 
 ### 2.1 Unit tests are automatically executed inside the development pipeline
 
+<img width="1259" height="546" alt="image" src="https://github.com/user-attachments/assets/5b90c012-e859-496a-bb76-5d698c534abd" />
+
 ### 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standard
 
 ### 2.3 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells and cyclomatic complexity, code coverage
