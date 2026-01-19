@@ -62,6 +62,10 @@ We hebben gekeken naar andere branching models, zoals Trunk-based development (w
 
 ### 1.1 A suitable development pipeline is chosen for the application
 
+We used Github Actions for our CI pipelene
+
+<img width="1817" height="580" alt="image" src="https://github.com/user-attachments/assets/db725073-9766-4265-a99d-16e582a3b8fd" />
+
 ### 1.2 The build process is automatically triggered on push
 
 ### 2.1 Developers are informed when a build fails
