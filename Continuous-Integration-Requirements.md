@@ -86,7 +86,7 @@ We used Github Actions for our CI pipelene
 
 ### 1.2 Every release is based on well formatted user stories
 
-<FOTO VAN DE USER STORIES OF GITHUB ISSUES>
+FOTO VAN DE USER STORIES OF GITHUB ISSUES
 
 We bouwen onze applicatie aan de hand van onze opgestelde User Story. Elke toevoeging aan de app begint met een User Story die is opgezet. Dit zorgt ervoor dat we altijd bouwen wat de gebruiker nodig heeft of wilt.
 
@@ -142,7 +142,7 @@ Toen de pipeline kapot ging, hebben we een hotfix uitgevoerd die nodig was buite
 
 ### 2.7 Project documentation has been updated for every release (to support onboarding a new developer / tester)
 
-<FOTO VAN DE README.md WAAR STAAT HOE WE DE BACKEND EN FRONTEND MOETEN OPSTARTEN>
+FOTO VAN DE README.md WAAR STAAT HOE WE DE BACKEND EN FRONTEND MOETEN OPSTARTEN
 
 Bij elke release houden we documentatie bij. Hierdoor kan een nieuwe developer direct zien hoe de nieuwste versie van de software lokaal gedraaid moet worden
 
