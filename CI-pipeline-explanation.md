@@ -1,25 +1,9 @@
-# CI Pipeline – Build & Test Svelte App
+# CI – Build & Test Svelte App
 
-This document explains how the CI – Build & Test Svelte App GitHub Actions pipeline works, step by step.
-The pipeline ensures code quality, reliability, and consistency for all changes merged into main.
 
-## 1. Purpose of the Pipeline
+This sets the name of the workflow as it will appear in the GitHub Actions tab.
 
-The CI pipeline is designed to:
-
-Automatically validate code changes
-
-Enforce coding standards and best practices
-
-Detect bugs early through testing
-
-Ensure the application builds successfully
-
-Provide actionable feedback through reports and notifications
-
-This helps maintain a stable, high-quality Svelte codebase.
-
-## 2. When the Pipeline Runs
+Triggering the Workflow
 on:
   push:
     branches: ["main"]
@@ -27,37 +11,35 @@ on:
     branches: ["main"]
 
 
-The pipeline is triggered when:
+The workflow runs automatically when you push code to the main branch.
 
-Code is pushed directly to the main branch
+It also runs when a pull request is opened targeting main.
 
-A pull request is opened or updated targeting main
+This ensures that all important changes are tested before merging.
 
-This guarantees that every change affecting production is validated.
+Permissions
+permissions:
+  contents: write
 
-## 3. Job Overview
+
+Gives the workflow permission to write to the repository, which is needed for deploying to GitHub Pages.
+
+Jobs
+
+The pipeline has a single job called build that runs on an Ubuntu Linux VM:
+
 jobs:
   build:
     runs-on: ubuntu-latest
 
-
-The pipeline contains a single job called build
-
-It runs on the latest Ubuntu GitHub runner
-
-All steps run sequentially
-
-If a critical step fails, the job stops
-
-## 4. Pipeline Steps Explained
-4.1 Checkout Repository
+## Step 1: Checkout Repository
 - name: Checkout code
   uses: actions/checkout@v4
 
 
-Clones the repository into the CI runner so the workflow can access the source code.
+Pulls your repository’s code into the runner so the workflow can access it.
 
-4.2 Set Up Node.js Environment
+## Step 2: Set up Node.js
 - name: Set up Node.js
   uses: actions/setup-node@v4
   with:
@@ -66,204 +48,138 @@ Clones the repository into the CI runner so the workflow can access the source c
     cache: 'npm'
 
 
-This step:
+Installs Node.js version 20 (or the version in your .nvmrc file).
 
-Installs Node.js v20
+Enables npm caching to speed up dependency installation.
 
-Ensures consistency with local development using .nvmrc
-
-Enables npm dependency caching to speed up builds
-
-4.3 Install Dependencies
+## Step 3: Install Dependencies
 - name: Install dependencies
   run: rm -rf node_modules package-lock.json | npm ci || npm install
+  working-directory: .
 
 
-What happens:
+Cleans any existing node_modules and lock files.
 
-Removes existing dependencies and lockfile
+Installs dependencies using npm ci (preferred for CI) or falls back to npm install.
 
-Attempts a clean, reproducible install using npm ci
+## Step 4: Build Docker Image & Smoke Test
+- name: Build Docker image
+  run: docker build -t svelte-app:${{ github.sha }} .
 
-Falls back to npm install if needed
+- name: Run Docker container smoke test
+  run: |
+    docker run -d -p 3000:80 --name svelte-test svelte-app:${{ github.sha }}
+    sleep 5
+    curl -f http://localhost:3000
+    docker stop svelte-test
 
-This guarantees a clean and reliable dependency installation.
 
-## 5. Code Quality Checks (Linting)
-5.1 Basic ESLint Checks
+Builds a Docker image of your app.
+
+Runs it in a temporary container on port 3000.
+
+Uses curl to check that the app starts correctly.
+
+Stops the container after verification.
+✅ This ensures your Docker build works before continuing.
+
+## Step 5: Linting
 - name: Run ESLint (basic)
-  run: npm run lint
+  run: npm run lint 
 
-
-Script used:
-
-"lint": "eslint . || true"
-
-
-Checks for:
-
-Syntax errors
-
-Bad practices
-
-Svelte-specific issues
-
-Lint warnings are reported but do not fail the pipeline.
-
-5.2 Code Smells & Complexity Analysis
 - name: Run ESLint (code smells + cyclomatic complexity)
   run: npm run lint:codeSmells
 
-
-Script used:
-
-"lint:codeSmells": "eslint . --rule 'complexity: [warn, { max: 10 }]' --rule 'sonarjs/cognitive-complexity: [warn, 15]' || true"
-
-
-Analyzes:
-
-Cyclomatic complexity
-
-Cognitive complexity (SonarJS)
-
-Maintainability and readability
-
-Results are warnings only, encouraging continuous improvement.
-
-5.3 Generate ESLint JSON Report
 - name: Generate ESLint JSON Report
   run: npx eslint . -f json -o eslint-report.json || true
 
-
-Generates a machine-readable ESLint report for auditing and analysis.
-
-5.4 Upload ESLint Report
 - name: Upload ESLint Report
   uses: actions/upload-artifact@v4
+  with:
+    name: eslint-report
+    path: eslint-report.json
 
 
-Uploads the ESLint report as a downloadable artifact in GitHub Actions.
+Checks your code for syntax errors, style issues, and code smells.
 
-## 6. Build the Svelte Application
+Generates a JSON report and uploads it as an artifact to GitHub for review.
+
+## Step 6: Build Project
 - name: Build project
   run: npm run build
 
 
-Script used:
+Builds your Svelte app into static files (ready for deployment).
 
-"build": "vite build"
-
-
-This step:
-
-Builds the application using Vite
-
-Produces optimized production assets
-
-Fails if build errors occur
-
-## 7. Run Unit Tests with Coverage
+## Step 7: Run Unit Tests
 - name: Run tests with coverage
   run: npm run test -- --coverage
 
-
-Scripts used:
-
-"test": "npm run test:unit -- --run"
-"test:unit": "vitest"
-
-
-This step:
-
-Executes all unit tests using Vitest
-
-Collects code coverage metrics
-
-Ensures new changes don’t introduce regressions
-
-7.1 Upload Coverage Report
 - name: Upload coverage report
   uses: actions/upload-artifact@v4
+  with:
+    name: coverage-report
+    path: coverage
+    retention-days: 7
 
 
-Coverage reports are uploaded and retained for 7 days.
+Runs automated unit tests and collects test coverage.
 
-## 8. Upload Build Artifact
+Uploads coverage data as an artifact for analysis.
+
+## Step 8: Build Artifact for Deployment
 - name: Upload build artifact
   if: success()
+  uses: actions/upload-artifact@v4
+  with:
+    name: svelte-build
+    path: build
+    retention-days: 7
 
 
-Uploads the production build output
+Saves the built files (build/) so they can be reused or downloaded.
 
-Runs only if all previous steps succeed
+## Step 9: Handle 404 Pages
+- name: Add 404 fallback
+  run: cp build/index.html build/404.html
 
-Useful for testing, debugging, or deployment
 
-## 9. Discord Failure Notification
+GitHub Pages needs a 404.html for SPA routing fallback.
+
+This copies your index.html so client-side routing works.
+
+## Step 10: Verify Build
+- name: Verify build output
+  run: ls -la build
+
+
+Quick check to see that the build folder exists and contains files.
+
+## Step 11: Deploy to GitHub Pages
+- name: Deploy to GitHub Pages
+  uses: peaceiris/actions-gh-pages@v4
+  with:
+    github_token: ${{ secrets.GITHUB_TOKEN }}
+    publish_dir: build
+    force_orphan: true
+
+
+Publishes the contents of build/ to the gh-pages branch.
+
+force_orphan: true ensures a clean history for the GitHub Pages branch.
+
+## Step 12: Notify Discord on Failure
 - name: Notify Discord on failure
   if: failure()
+  run: |
+    curl -H "Content-Type: application/json" \
+      -X POST \
+      -d "{\"content\": \"❌ CI FAILED for **$GITHUB_REPOSITORY**\n🔧 Job: build\n📌 Commit: $GITHUB_SHA\n👤 Author: $GITHUB_ACTOR\"}" \
+      ${{ secrets.DISCORD_WEBHOOK_URL }}
 
 
-If the pipeline fails:
+Sends a message to Discord if the workflow fails.
 
-A message is sent to Discord via webhook
+Includes repository name, commit, and author.
 
-Includes repository name, commit SHA, author, and job name
-
-Enables immediate team awareness and faster fixes
-
-## 10. ESLint Configuration Summary
-
-The ESLint configuration enforces:
-
-No unused variables
-
-No unsafe HTML in Svelte
-
-Strict equality (===)
-
-No console.log statements
-
-Clean Svelte component structure
-
-Complexity and code smell detection (SonarJS)
-
-Prettier compatibility
-
-This ensures consistent, readable, and maintainable code.
-
-## 11. Pipeline Flow Summary
-
-Every CI run performs the following:
-
-Clone the repository
-
-Set up Node.js
-
-Install dependencies
-
-Run ESLint and complexity checks
-
-Generate and upload lint reports
-
-Build the application
-
-Run unit tests with coverage
-
-Upload coverage and build artifacts
-
-Notify Discord if a failure occurs
-
-✅ Result
-
-This CI pipeline provides:
-
-Reliable validation for all changes
-
-Strong code quality enforcement
-
-Early detection of bugs and build issues
-
-Clear visibility through reports and notifications
-
-It ensures that only tested, clean, and buildable code reaches main.
+Useful for team notifications and fast debugging.
