@@ -86,7 +86,7 @@ We used Github Actions for our CI pipelene
 
 ### 2.4 The software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker (containerization is applied)
 
-TODO
+<img width="1309" height="592" alt="image" src="https://github.com/user-attachments/assets/8f8d2766-d096-4631-ad1c-5d6d42cc3b05" />
 
 ### 3.1 Environmental parameters are managed separately
 
